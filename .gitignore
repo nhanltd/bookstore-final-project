@@ -1,0 +1,82 @@
+# ==============================================================================
+# Hợp nhất gitignore cho C# Backend và React Frontend
+# ==============================================================================
+
+# ------------------------------------------------------------------------------
+# 1. C# Backend & .NET Core
+# ------------------------------------------------------------------------------
+# Build outputs
+[Bb]in/
+[Oo]bj/
+[Log]/
+
+# Visual Studio / Rider cache & user configs
+.vs/
+.idea/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# NuGet Packages
+*.nupkg
+# Restore artifacts
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# MSBuild build archives
+*.gpState
+*.cache
+*.spec
+
+# .NET core local tools & user secrets
+.net/
+secrets.json
+appsettings.Development.json
+
+# ------------------------------------------------------------------------------
+# 2. Node.js & React Frontend (web/)
+# ------------------------------------------------------------------------------
+# Dependencies
+node_modules/
+jspm_packages/
+web/node_modules/
+
+# Production builds
+dist/
+build/
+web/dist/
+web/build/
+
+# Vite Cache & TS build info
+.vite/
+.tsbuildinfo
+web/.vite/
+web/tsconfig.tsbuildinfo
+node_modules/.tmp/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+.pnpm-debug.log*
+
+# Environment files
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+*.env.local
+
+# ------------------------------------------------------------------------------
+# 3. Hệ điều hành & Khác
+# ------------------------------------------------------------------------------
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+*.bak
+*.swp

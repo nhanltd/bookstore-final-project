@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="AuthService/AuthService.csproj" />
+  <Project Path="BookStore.Shared/BookStore.Shared.csproj" />
+  <Project Path="InventoryService/InventoryService.csproj" />
+  <Project Path="OrderService/OrderService.csproj" />
+  <Project Path="ReportService/ReportService.csproj" />
+</Solution>
