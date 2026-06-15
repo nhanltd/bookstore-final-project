@@ -6,6 +6,22 @@ This project implements **9 software design patterns** (Creational, Structural, 
 
 ---
 
+## ⚡ AUTOMATED QUICK START (RECOMMENDED)
+
+To make it as simple as possible to run and present the system, a Windows startup script **`run_all.bat`** is provided in the project root:
+
+1. **Double-click [run_all.bat](file:///c:/Users/nhan/workplace/hsu/sa/final-project/run_all.bat)** in the root folder.
+2. The script will automatically:
+   * Setup & seed the database `BookStore` in SQL Server Express.
+   * Build the C# solution.
+   * Open 4 background terminals for the C# Microservices (Ports 5001-5004).
+   * Open a background terminal for the React dev server (Port 3000).
+   * Wait 5 seconds and **automatically open the application** in your default web browser at [http://localhost:3000](http://localhost:3000).
+
+*(Note: Keep all automatically opened command prompt windows running during your testing session).*
+
+---
+
 ## 🚀 Key Features
 
 1. **Centralized Authentication (SSO):** A Single Sign-On system issuing stateless **JWT Bearer Tokens** from the C# `AuthService`. Secure password hashing via `BCrypt`.

@@ -4,6 +4,22 @@ Tài liệu này hướng dẫn chi tiết cách chạy dự án và cách kiể
 
 ---
 
+## ⚡ KHỞI CHẠY NHANH NHẤT (KHUYÊN DÙNG)
+
+Để thuận tiện nhất cho việc chạy thử và thuyết trình, tôi đã viết sẵn 1 file kịch bản tự động **`run_all.bat`** tại thư mục gốc. Bạn chỉ cần:
+
+* **Double-click vào file [run_all.bat](file:///c:/Users/nhan/workplace/hsu/sa/final-project/run_all.bat)** tại thư mục gốc của project.
+* File script sẽ tự động thực hiện:
+  1. Khởi tạo và nạp dữ liệu mẫu vào SQL Server Express.
+  2. Biên dịch toàn bộ các Microservices C#.
+  3. Mở các cửa sổ terminal riêng biệt để chạy 4 Microservices Backend (Port 5001-5004).
+  4. Mở cửa sổ terminal chạy React Frontend (Port 3000).
+  5. Đợi 5 giây để hệ thống sẵn sàng và **tự động mở trình duyệt** truy cập: [http://localhost:3000](http://localhost:3000).
+
+*(Lưu ý: Vui lòng không tắt các cửa sổ terminal vừa tự động mở lên trong quá trình kiểm thử).*
+
+---
+
 ## 1. Chuẩn bị Cơ sở dữ liệu (SQL Server)
 
 Hệ thống sử dụng database **SQL Server Express** đã được cấu hình và kiểm tra hoạt động trên máy của bạn.
